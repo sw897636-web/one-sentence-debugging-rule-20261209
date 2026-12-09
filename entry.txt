@@ -1,0 +1,1 @@
+A bug that vanishes on the second run is state, not luck: dump the DB row, env vars and clock when it fails, then replay that exact snapshot until it fails every time.
