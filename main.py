@@ -8,7 +8,7 @@ and hands over a move a developer can use the same day.
 
 import os
 
-RULE = "A bug that vanishes on the second run is state, not luck: dump the DB row, env vars and clock when it fails, then replay that exact snapshot until it fails every time."
+RULE = "A bug that vanishes on rerun was healed by its own first run: list what that run wrote (DB rows, cache keys, temp files, tokens), undo those writes, and it fails on demand again."
 
 
 def main() -> None:
